@@ -1,0 +1,7 @@
+langchain 
+langgraph 
+requests 
+python-dotenv 
+typing-extensions 
+IPython
+langchain-deepseek
